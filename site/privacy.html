@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Nextleg</title>
+<meta name="description" content="What Nextleg does with your data, who else sees it, and where it goes.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Nextleg home">
+      <img src="assets/brand/nextleg-lockup-horizontal-on-dark.svg" alt="Nextleg">
+    </a>
+    <nav class="site">
+      <a href="./#features">Features</a>
+      <a href="./#screens">The app</a>
+      <a href="./#how">How it works</a>
+      <a href="./#pricing">Pricing</a>
+    </nav>
+  </div>
+</header>
+
+<!-- TODO(legal) — this page is written from what the code actually does today,
+     not from a template. Before launch:
+       * Replace [OPERATOR] with the registered entity, company number and
+         registered office, and name the UK GDPR controller.
+       * Confirm privacy@getnextleg.com and hello@getnextleg.com receive mail.
+         The apex MX currently routes inbound mail to the app's ingestion path.
+       * Three things below describe real gaps rather than settled behaviour,
+         and are cheaper to fix than to disclose. See the handover notes.
+       * Have a solicitor review it. -->
+
+<section class="legal">
+  <div class="wrap">
+    <span class="eyebrow">Legal</span>
+    <h1>Privacy policy</h1>
+    <p class="updated">Last updated 30 August 2026</p>
+
+    <p>This explains what Nextleg does with your information. We&rsquo;ve written it from
+    what the software actually does, not from a template, so it is more specific than
+    most — including about the parts that involve sending your data to someone else.</p>
+
+    <p>The controller of your personal data is <strong>[OPERATOR]</strong>, registered in
+    England and Wales. Contact us at
+    <a href="mailto:privacy@getnextleg.com">privacy@getnextleg.com</a>.</p>
+
+    <h2>What we hold</h2>
+
+    <h3>Your account</h3>
+    <p>When you sign in we store an identifier for you, your display name, your email
+    address, which provider you signed in with, your timezone and your preferences. We
+    never see or store your password — sign-in is handled by Microsoft Entra External ID,
+    and if you sign in with Google or a Microsoft account, by them.</p>
+
+    <h3>Your trips</h3>
+    <p>Everything you put on a trip: its name, dates and destination, your notes, and the
+    flights, hotels, trains and events on it — including confirmation numbers, addresses,
+    and the times and gates we look up for you. Files you attach, such as boarding
+    passes, are stored alongside the trip.</p>
+
+    <h3>Email you forward</h3>
+    <p>Each account gets its own forwarding address. When you send a booking confirmation
+    to it, <strong>we store the full message and its attachments</strong>, not just the
+    details we pull out of them. We need the original so we can re-read it if the first
+    pass got something wrong, and so you can go back to the source.</p>
+    <p>Your forwarding address contains your account identifier. Anyone you hand it to can
+    see that string, and anyone who learns it can send mail into your account — which is
+    why mail from an address you haven&rsquo;t trusted is held rather than acted on.</p>
+
+    <h3>Your devices</h3>
+    <p>If you turn on notifications we store a push token for that device, its platform
+    and app version, and which notifications you want.</p>
+
+    <h3>Links you share</h3>
+    <p>A shared trip link is a secret URL with no sign-in behind it. Anyone holding it can
+    see the sections you chose. We store the link, what it exposes, who made it and when
+    it expires. You can revoke one at any time.</p>
+
+    <h2>Why we&rsquo;re allowed to hold it</h2>
+    <p>Under UK and EU data protection law we rely on:</p>
+    <ul>
+      <li><strong>Performing our contract with you</strong> — for everything that is just
+      the app working: storing your trips, reading a confirmation you forwarded, tracking
+      a flight, sending you the alert you asked for.</li>
+      <li><strong>Our legitimate interests</strong> — keeping the service secure, working
+      out why something broke, and preventing abuse.</li>
+      <li><strong>Your consent</strong> — for push notifications, which you can withdraw
+      in the app or in your device settings.</li>
+    </ul>
+
+    <h2>Automated reading of your email, and where it goes</h2>
+    <p>This is the part worth reading twice.</p>
+    <p>When you forward a booking confirmation from a sender you&rsquo;ve trusted, the
+    <strong>entire message</strong> — sender, subject and full body, plus the text of PDF
+    attachments — is sent to a large language model to have the booking details pulled
+    out of it. The model runs on <strong>Microsoft Azure OpenAI Service</strong>, in
+    Microsoft&rsquo;s <strong>East US 2</strong> region. Your email content therefore leaves
+    the UK and the EU. Azure OpenAI does not use it to train models.</p>
+    <p>Mail from a sender you have <em>not</em> trusted is held and shown to you first.
+    Nothing in a held message reaches the model until you approve it. Trusting is per
+    exact sender address, never per domain.</p>
+    <p>The model gets things wrong, and it can&rsquo;t un-see a message you forwarded by
+    mistake. Forward only what you mean to.</p>
+
+    <h2>Who else sees your data</h2>
+    <p>We don&rsquo;t sell your data and we don&rsquo;t share it for advertising. We use these
+    providers to run the service:</p>
+
+    <table>
+      <tr><th>Provider</th><th>What it gets</th><th>Where</th></tr>
+      <tr><td>Microsoft Azure</td><td>Hosting, databases and file storage — all of the above</td><td>UK, EU and US</td></tr>
+      <tr><td>Microsoft Entra External ID</td><td>Sign-in; your email address and name</td><td>EU</td></tr>
+      <tr><td>Azure OpenAI Service</td><td>Full text of email you forward; trip destinations</td><td>US</td></tr>
+      <tr><td>Resend</td><td>Email in and out — the messages you forward, and alerts we send you</td><td>EU and US</td></tr>
+      <tr><td>FlightAware and AviationStack</td><td>Flight number, airline, date and airports. Not your name</td><td>US</td></tr>
+      <tr><td>Google Maps</td><td>Addresses of hotels and venues, to place them on a map. Your browser also contacts Google directly to draw it</td><td>US</td></tr>
+      <tr><td>Tavily</td><td>Search terms built from a trip&rsquo;s destination and dates. Not your name</td><td>US</td></tr>
+      <tr><td>Unsplash</td><td>A destination name, to find a cover photo</td><td>US</td></tr>
+      <tr><td>Google Firebase</td><td>Push notifications: your device token and the alert text</td><td>US</td></tr>
+      <tr><td>Honeycomb</td><td>Diagnostic records of what the software did — see below</td><td>US</td></tr>
+      <tr><td>Cloudflare</td><td>Our DNS. No user data</td><td>Global</td></tr>
+    </table>
+
+    <p>We&rsquo;ll also hand over data where the law requires it, and if Nextleg is ever sold
+    or transferred, we&rsquo;ll tell you before your data moves.</p>
+
+    <h2>Diagnostics</h2>
+    <p>We record what the software did — which requests ran, what failed, how long things
+    took — and send it to Honeycomb so we can find and fix problems. Today these records
+    <strong>include the content of email you forward</strong> and details of the trips
+    built from it, because the diagnostics for the email-reading step capture the text
+    that was sent to the model. They are retained by Honeycomb on a rolling window and
+    are used only to operate and debug the service.</p>
+    <p>We have no analytics, no advertising or tracking pixels, and no third-party scripts
+    on the website or in the apps.</p>
+
+    <h2>International transfers</h2>
+    <p>Your trips, your account and your stored email sit in the UK and the EU. But as the
+    tables above show, several parts of the service — most importantly the reading of
+    forwarded email, and our diagnostics — run in the United States. Where a provider is
+    outside the UK or EEA we rely on the UK International Data Transfer Addendum and the
+    EU Standard Contractual Clauses.</p>
+
+    <h2>How long we keep it</h2>
+    <ul>
+      <li><strong>Held email awaiting your review</strong> — 7 days, then deleted.</li>
+      <li><strong>Device registrations</strong> — 180 days after last use.</li>
+      <li><strong>Cached flight and place lookups</strong> — up to 30 days.</li>
+      <li><strong>Your account, trips, files and processed email</strong> — kept until you
+      ask us to delete them. We don&rsquo;t currently expire old trips.</li>
+    </ul>
+
+    <h2>Cookies</h2>
+    <p>The web app sets one cookie, to keep you signed in. It lasts about eight hours and
+    it is ours, not a third party&rsquo;s. It is strictly necessary for the app to work, so we
+    don&rsquo;t ask for consent to set it — there is nothing else to consent to. Your theme
+    choice is remembered in your browser&rsquo;s local storage and never leaves it.</p>
+
+    <h2>Your rights</h2>
+    <p>You can ask us to give you a copy of your data, correct it, delete it, restrict or
+    object to what we do with it, or hand it to another provider. Some of this you can do
+    yourself in the app — you can delete a flight, hotel, event, file, device or share
+    link, and remove a processed email along with its attachments.</p>
+    <p><strong>To close your account and have everything erased, email
+    <a href="mailto:privacy@getnextleg.com">privacy@getnextleg.com</a>.</strong> There is
+    no self-service button for it yet, so we do it by hand. We&rsquo;ll confirm within 30
+    days.</p>
+    <p>If you think we&rsquo;ve got this wrong, please tell us first — but you can complain to
+    the Information Commissioner&rsquo;s Office at
+    <a href="https://ico.org.uk/make-a-complaint/" rel="noopener">ico.org.uk</a>.</p>
+
+    <h2>Security</h2>
+    <p>Data is encrypted in transit and at rest. Access to production is limited and
+    authenticated. Files are never publicly readable. Review tokens and sign-in codes are
+    stored hashed, not in the clear.</p>
+    <p>Two limits worth being straight about: a <strong>shared trip link is a secret URL
+    with no password</strong>, so anyone it reaches can open it — revoke it if it goes
+    astray. And your forwarding address is a valid inbox: treat it as semi-public and
+    leave sender trust switched on.</p>
+
+    <h2>Children</h2>
+    <p>Nextleg isn&rsquo;t for under-16s and we don&rsquo;t knowingly collect their data. If you
+    think a child has an account, tell us and we&rsquo;ll remove it.</p>
+
+    <h2>Changes</h2>
+    <p>If we change this policy we&rsquo;ll update the date at the top, and we&rsquo;ll tell you in
+    the app before anything material takes effect.</p>
+
+    <h2>Getting in touch</h2>
+    <p><a href="mailto:privacy@getnextleg.com">privacy@getnextleg.com</a> for anything on
+    this page. <a href="mailto:hello@getnextleg.com">hello@getnextleg.com</a> for
+    everything else.</p>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <img src="assets/brand/nextleg-lockup-horizontal-on-dark.svg" alt="Nextleg">
+    <span>&copy; 2026 Nextleg. All rights reserved.</span>
+    <nav>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

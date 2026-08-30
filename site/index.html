@@ -3,22 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TripManager</title>
-<meta name="description" content="TripManager keeps every flight, hotel and booking for a trip in one itinerary, and tracks flight status for you automatically.">
+<title>Nextleg — always know your next leg</title>
+<meta name="description" content="Nextleg keeps every leg of your trip in one place — flights, hotels, trains and events — and gives you a heads-up the second anything moves.">
+<link rel="canonical" href="https://getnextleg.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nextleg — always know your next leg">
+<meta property="og:description" content="Every leg of your trip in one place, with a heads-up the second anything moves.">
+<meta property="og:url" content="https://getnextleg.com/">
+<meta property="og:image" content="https://getnextleg.com/assets/brand/social-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap">
 <link rel="stylesheet" href="styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234c9aff'/%3E%3Cpath d='M7 18l18-7-6 14-2.5-5.5z' fill='%2306121f'/%3E%3C/svg%3E">
 </head>
 <body>
 
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="./">
-      <svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#4c9aff"/><path d="M7 18l18-7-6 14-2.5-5.5z" fill="#06121f"/></svg>
-      TripManager
+    <a class="brand" href="./" aria-label="Nextleg home">
+      <img src="assets/brand/nextleg-lockup-horizontal-on-dark.svg" alt="Nextleg">
     </a>
     <nav class="site">
       <a href="#features">Features</a>
-      <a href="#screens">Screens</a>
+      <a href="#screens">The app</a>
       <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
     </nav>
@@ -27,81 +38,82 @@
 
 <div class="hero">
   <div class="wrap">
-    <span class="badge">Coming soon</span>
-    <h1>Every part of a trip, in one itinerary.</h1>
+    <span class="badge"><i></i>In active development</span>
+    <h1>Go further. We&rsquo;ve got the next leg.</h1>
     <p class="lede">
-      TripManager collects the flights, hotels and events for a trip into a single
-      timeline, then keeps the flights up to date on its own. Forward a booking
-      confirmation and it fills itself in.
+      Nextleg keeps every leg of a trip in one place — flights, trains, hotels and
+      the things you booked to do — and tells you the moment one of them moves.
+      Forward the confirmation email and it fills itself in.
     </p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="#features">See the features</a>
-      <a class="btn btn-ghost" href="#pricing">Pricing</a>
+      <a class="btn nl-btn-primary" href="#features">See what it does</a>
+      <a class="btn nl-btn-secondary" href="#pricing">Pricing</a>
     </div>
   </div>
 </div>
 
 <section id="features">
   <div class="wrap">
-    <h2>What it does</h2>
-    <p class="sub">The top-level capabilities of the app as it stands today.</p>
+    <span class="eyebrow">What it does</span>
+    <h2>The whole trip, top to bottom.</h2>
+    <p class="sub">Everything below is in the app today.</p>
 
     <div class="features">
 
       <div class="feature">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="20" cy="18" r="2"/></svg>
-        <h3>One itinerary per trip</h3>
-        <p>Flights, hotels and events sit on a single ordered timeline, so a trip reads
-        top to bottom instead of living across five different confirmation emails.</p>
+        <h3>One timeline per trip</h3>
+        <p>Flights, hotels and events sit in order on a single day-by-day timeline, so a
+        trip reads top to bottom instead of living across five confirmation emails.</p>
       </div>
 
       <div class="feature">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15l18-7-6.5 13-2.5-5.5z"/></svg>
-        <h3>Automatic flight tracking</h3>
-        <p>Once a flight is on a trip it is polled continuously and moves through
-        scheduled, boarding, departed, in flight and arrived without anyone touching it.</p>
+        <h3>Flights that track themselves</h3>
+        <p>Add a flight once and it keeps itself current — scheduled, boarding, departed,
+        in the air, landed. If the gate or the time moves, you hear about it.</p>
       </div>
 
       <div class="feature">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 8l9 6 9-6"/></svg>
-        <h3>Booking emails, ingested</h3>
-        <p>Forward a confirmation and the flight, hotel or event details are extracted
-        from it. Mail from senders you have not trusted yet is held for review first.</p>
+        <h3>Forward the email, we&rsquo;ll read it</h3>
+        <p>Send a booking confirmation to your trip address and the flight, hotel or event
+        comes out of it. Mail from a sender you haven&rsquo;t trusted yet waits for your nod.</p>
       </div>
 
       <div class="feature">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        <h3>Event discovery</h3>
-        <p>Search for things happening near where you are staying, on the dates you are
-        there, and add them to the trip in one step.</p>
+        <h3>Things to do, near where you&rsquo;re staying</h3>
+        <p>Search what&rsquo;s on around your hotel, on the dates you&rsquo;re actually there, and
+        put it on the trip in one tap.</p>
       </div>
 
       <div class="feature">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        <h3>Hotels and places on a map</h3>
-        <p>Stays and venues are geocoded and shown on a map, so the shape of a trip is
-        obvious before you land.</p>
+        <h3>See the shape of it on a map</h3>
+        <p>Stays and venues get pinned, so you know how far the hotel is from the thing
+        you booked before you land, not after.</p>
       </div>
 
       <div class="feature">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>
-        <h3>Share a trip by link</h3>
-        <p>Hand out a link that shows only the sections you choose. Whoever opens it does
-        not need an account.</p>
+        <h3>Share a link, not an account</h3>
+        <p>Send whoever&rsquo;s coming a link that shows only the parts you pick. They don&rsquo;t
+        need to sign up for anything.</p>
       </div>
 
       <div class="feature">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
-        <h3>Web and mobile</h3>
-        <p>The same trips on the web app and on a native iOS and Android app, with status
-        changes reaching you as they happen.</p>
+        <h3>Phone and web, same trip</h3>
+        <p>A native iOS and Android app and a web app, both looking at the same trip, with
+        changes pushed to your phone as they happen.</p>
       </div>
 
       <div class="feature">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 4.5L4 12l4.5 7.5M15.5 4.5L20 12l-4.5 7.5"/></svg>
-        <h3>Open to your assistant</h3>
-        <p>A built-in MCP server lets an AI assistant read your trips and add flights on
-        your behalf, over a proper authorization flow.</p>
+        <h3>Your assistant can help</h3>
+        <p>A built-in MCP server lets an AI assistant you already use read your trips and
+        add flights for you, behind a proper sign-in.</p>
       </div>
 
     </div>
@@ -110,132 +122,40 @@
 
 <section id="screens">
   <div class="wrap">
-    <h2>What it looks like</h2>
-    <p class="sub">Representative views of the app. These are illustrations of the real screens.</p>
+    <span class="eyebrow">The app</span>
+    <h2>This is the actual thing.</h2>
+    <p class="sub">Screens straight out of the app, not mockups.</p>
 
     <div class="screens">
 
-      <figure class="screen screen-wide">
-        <svg viewBox="0 0 900 420" role="img" aria-label="Trip itinerary view showing a timeline of flights, hotels and events">
-          <rect width="900" height="420" fill="#131a23"/>
-          <rect x="0" y="0" width="900" height="34" fill="#0d1117"/>
-          <circle cx="20" cy="17" r="4.5" fill="#42505f"/>
-          <circle cx="38" cy="17" r="4.5" fill="#42505f"/>
-          <circle cx="56" cy="17" r="4.5" fill="#42505f"/>
-          <rect x="80" y="9" width="300" height="16" rx="8" fill="#182029"/>
-
-          <rect x="0" y="34" width="196" height="386" fill="#0f151d"/>
-          <rect x="20" y="58" width="96" height="10" rx="5" fill="#31404f"/>
-          <rect x="20" y="92" width="156" height="30" rx="6" fill="#1b2b40"/>
-          <rect x="32" y="102" width="76" height="9" rx="4.5" fill="#4c9aff"/>
-          <rect x="20" y="132" width="156" height="30" rx="6" fill="#141c25"/>
-          <rect x="32" y="142" width="92" height="9" rx="4.5" fill="#39485a"/>
-          <rect x="20" y="172" width="156" height="30" rx="6" fill="#141c25"/>
-          <rect x="32" y="182" width="64" height="9" rx="4.5" fill="#39485a"/>
-          <rect x="20" y="212" width="156" height="30" rx="6" fill="#141c25"/>
-          <rect x="32" y="222" width="84" height="9" rx="4.5" fill="#39485a"/>
-
-          <rect x="228" y="58" width="210" height="16" rx="6" fill="#2b3a4b"/>
-          <rect x="228" y="84" width="130" height="10" rx="5" fill="#26313f"/>
-
-          <line x1="243" y1="120" x2="243" y2="392" stroke="#26313f" stroke-width="2"/>
-
-          <circle cx="243" cy="146" r="7" fill="#4c9aff"/>
-          <rect x="268" y="120" width="604" height="72" rx="8" fill="#182029" stroke="#263140"/>
-          <rect x="286" y="136" width="60" height="11" rx="5.5" fill="#4c9aff"/>
-          <rect x="286" y="158" width="150" height="10" rx="5" fill="#2f3d4d"/>
-          <rect x="286" y="174" width="96" height="8" rx="4" fill="#26313f"/>
-          <rect x="742" y="136" width="112" height="20" rx="10" fill="#14351f"/>
-          <text x="798" y="150" font-family="sans-serif" font-size="11" fill="#3fb950" text-anchor="middle">In flight</text>
-          <rect x="742" y="166" width="112" height="8" rx="4" fill="#26313f"/>
-
-          <circle cx="243" cy="230" r="7" fill="#31404f"/>
-          <rect x="268" y="206" width="604" height="64" rx="8" fill="#182029" stroke="#263140"/>
-          <rect x="286" y="222" width="76" height="11" rx="5.5" fill="#7f8fa2"/>
-          <rect x="286" y="244" width="188" height="9" rx="4.5" fill="#2f3d4d"/>
-          <rect x="742" y="222" width="112" height="20" rx="10" fill="#1c2532"/>
-          <text x="798" y="236" font-family="sans-serif" font-size="11" fill="#97a4b4" text-anchor="middle">Hotel</text>
-
-          <circle cx="243" cy="308" r="7" fill="#31404f"/>
-          <rect x="268" y="284" width="604" height="64" rx="8" fill="#182029" stroke="#263140"/>
-          <rect x="286" y="300" width="104" height="11" rx="5.5" fill="#7f8fa2"/>
-          <rect x="286" y="322" width="164" height="9" rx="4.5" fill="#2f3d4d"/>
-          <rect x="742" y="300" width="112" height="20" rx="10" fill="#1c2532"/>
-          <text x="798" y="314" font-family="sans-serif" font-size="11" fill="#97a4b4" text-anchor="middle">Event</text>
-
-          <circle cx="243" cy="378" r="7" fill="#31404f"/>
-          <rect x="268" y="362" width="604" height="34" rx="8" fill="#151d26" stroke="#263140" stroke-dasharray="4 4"/>
-          <rect x="286" y="374" width="120" height="9" rx="4.5" fill="#31404f"/>
-        </svg>
-        <figcaption>Trip itinerary: flights, hotels and events on one timeline, with live flight status.</figcaption>
+      <figure class="screen">
+        <img src="assets/screens/home.png" width="780" height="1688" loading="lazy" alt="Nextleg trips list with the next trip shown as a large cover-photo card and two planned trips below.">
+        <figcaption>Your trips, with the next one up front and how long you&rsquo;ve got.</figcaption>
       </figure>
 
       <figure class="screen">
-        <svg viewBox="0 0 440 300" role="img" aria-label="Flight status card showing progress from scheduled to arrived">
-          <rect width="440" height="300" fill="#131a23"/>
-          <rect x="24" y="26" width="392" height="248" rx="10" fill="#182029" stroke="#263140"/>
-
-          <rect x="46" y="48" width="70" height="14" rx="7" fill="#4c9aff"/>
-          <rect x="46" y="72" width="120" height="9" rx="4.5" fill="#2f3d4d"/>
-          <rect x="300" y="46" width="94" height="22" rx="11" fill="#14351f"/>
-          <text x="347" y="61" font-family="sans-serif" font-size="11" fill="#3fb950" text-anchor="middle">Departed</text>
-
-          <text x="66" y="130" font-family="sans-serif" font-size="26" font-weight="700" fill="#e6edf3" text-anchor="middle">LHR</text>
-          <text x="66" y="150" font-family="sans-serif" font-size="12" fill="#97a4b4" text-anchor="middle">08:40</text>
-          <text x="374" y="130" font-family="sans-serif" font-size="26" font-weight="700" fill="#e6edf3" text-anchor="middle">JFK</text>
-          <text x="374" y="150" font-family="sans-serif" font-size="12" fill="#97a4b4" text-anchor="middle">11:25</text>
-
-          <line x1="110" y1="122" x2="330" y2="122" stroke="#26313f" stroke-width="2" stroke-dasharray="5 5"/>
-          <line x1="110" y1="122" x2="238" y2="122" stroke="#4c9aff" stroke-width="2"/>
-          <path d="M232 116l16 6-16 6 3-6z" fill="#4c9aff"/>
-
-          <line x1="60" y1="196" x2="380" y2="196" stroke="#26313f" stroke-width="2"/>
-          <circle cx="60" cy="196" r="6" fill="#4c9aff"/>
-          <circle cx="140" cy="196" r="6" fill="#4c9aff"/>
-          <circle cx="220" cy="196" r="6" fill="#4c9aff"/>
-          <circle cx="300" cy="196" r="6" fill="#31404f"/>
-          <circle cx="380" cy="196" r="6" fill="#31404f"/>
-          <text x="60" y="222" font-family="sans-serif" font-size="10" fill="#97a4b4" text-anchor="middle">Scheduled</text>
-          <text x="140" y="222" font-family="sans-serif" font-size="10" fill="#97a4b4" text-anchor="middle">Boarding</text>
-          <text x="220" y="222" font-family="sans-serif" font-size="10" fill="#e6edf3" text-anchor="middle">Departed</text>
-          <text x="300" y="222" font-family="sans-serif" font-size="10" fill="#5b6b7d" text-anchor="middle">In flight</text>
-          <text x="380" y="222" font-family="sans-serif" font-size="10" fill="#5b6b7d" text-anchor="middle">Arrived</text>
-
-          <rect x="46" y="240" width="348" height="16" rx="8" fill="#141c25"/>
-        </svg>
-        <figcaption>Flight status updates itself as the flight moves through its stages.</figcaption>
+        <img src="assets/screens/trip.png" width="780" height="1688" loading="lazy" alt="A trip in Nextleg: a map of the stops above a day-by-day itinerary starting with flight SK 4416 from BRS to OSL.">
+        <figcaption>One trip: the map above, the day-by-day itinerary below.</figcaption>
       </figure>
 
       <figure class="screen">
-        <svg viewBox="0 0 440 300" role="img" aria-label="Held email review screen showing details extracted from a booking confirmation">
-          <rect width="440" height="300" fill="#131a23"/>
-          <rect x="24" y="26" width="392" height="248" rx="10" fill="#182029" stroke="#263140"/>
+        <img src="assets/screens/addflight.png" width="780" height="1688" loading="lazy" alt="Adding a flight to a trip in Nextleg by flight number and date.">
+        <figcaption>Add a flight by its number and date — the rest is looked up.</figcaption>
+      </figure>
 
-          <rect x="46" y="48" width="150" height="12" rx="6" fill="#2b3a4b"/>
-          <rect x="286" y="44" width="108" height="22" rx="11" fill="#33290f"/>
-          <text x="340" y="59" font-family="sans-serif" font-size="11" fill="#d29922" text-anchor="middle">Held for review</text>
+      <figure class="screen">
+        <img src="assets/screens/inbox.png" width="780" height="1688" loading="lazy" alt="The Nextleg inbox showing a forwarded email that needs an answer and a processed booking confirmation added to a trip.">
+        <figcaption>Forwarded email, read and filed. If it&rsquo;s ambiguous, it asks.</figcaption>
+      </figure>
 
-          <rect x="46" y="82" width="348" height="1" fill="#263140"/>
+      <figure class="screen">
+        <img src="assets/screens/held.png" width="780" height="1688" loading="lazy" alt="Nextleg holding an email from an unrecognised sender, offering to trust the sender or discard it.">
+        <figcaption>Mail from someone new waits here until you say it&rsquo;s fine.</figcaption>
+      </figure>
 
-          <rect x="46" y="98" width="60" height="9" rx="4.5" fill="#39485a"/>
-          <rect x="120" y="98" width="180" height="9" rx="4.5" fill="#2f3d4d"/>
-          <rect x="46" y="120" width="60" height="9" rx="4.5" fill="#39485a"/>
-          <rect x="120" y="120" width="140" height="9" rx="4.5" fill="#2f3d4d"/>
-
-          <rect x="46" y="146" width="348" height="76" rx="8" fill="#141c25" stroke="#263140"/>
-          <rect x="62" y="162" width="84" height="10" rx="5" fill="#4c9aff"/>
-          <rect x="62" y="182" width="150" height="9" rx="4.5" fill="#2f3d4d"/>
-          <rect x="62" y="200" width="112" height="8" rx="4" fill="#26313f"/>
-          <rect x="290" y="160" width="88" height="14" rx="7" fill="#1c2532"/>
-
-          <rect x="46" y="238" width="118" height="26" rx="7" fill="#4c9aff"/>
-          <text x="105" y="255" font-family="sans-serif" font-size="12" font-weight="600" fill="#06121f" text-anchor="middle">Trust sender</text>
-          <rect x="176" y="238" width="92" height="26" rx="7" fill="#1c2532" stroke="#263140"/>
-          <text x="222" y="255" font-family="sans-serif" font-size="12" fill="#97a4b4" text-anchor="middle">Accept</text>
-          <rect x="280" y="238" width="92" height="26" rx="7" fill="#1c2532" stroke="#263140"/>
-          <text x="326" y="255" font-family="sans-serif" font-size="12" fill="#97a4b4" text-anchor="middle">Discard</text>
-        </svg>
-        <figcaption>Mail from an unfamiliar sender is held until you approve it once.</figcaption>
+      <figure class="screen">
+        <img src="assets/screens/files.png" width="780" height="1688" loading="lazy" alt="Files attached to a trip in Nextleg, including a boarding pass PDF.">
+        <figcaption>Boarding passes and confirmations, kept with the trip.</figcaption>
       </figure>
 
     </div>
@@ -244,30 +164,31 @@
 
 <section id="how">
   <div class="wrap">
-    <h2>How it works</h2>
-    <p class="sub">Four steps from an empty trip to one that maintains itself.</p>
+    <span class="eyebrow">How it works</span>
+    <h2>Four steps, then it looks after itself.</h2>
 
     <div class="steps">
       <div class="step">
-        <span class="num">Step one</span>
-        <h3>Create the trip</h3>
-        <p>Give it a name and dates. Everything else attaches to it.</p>
+        <span class="num">01</span>
+        <h3>Start the trip</h3>
+        <p>A name and some dates. Everything else hangs off that.</p>
       </div>
       <div class="step">
-        <span class="num">Step two</span>
-        <h3>Add the bookings</h3>
-        <p>Look up a flight by number and date, add a hotel, or forward the confirmation
-        email and let it be read for you.</p>
+        <span class="num">02</span>
+        <h3>Put the bookings on it</h3>
+        <p>Type a flight number, add a hotel, or just forward the confirmation and let it
+        be read for you.</p>
       </div>
       <div class="step">
-        <span class="num">Step three</span>
-        <h3>Let it track</h3>
-        <p>Flights are polled in the background and the itinerary updates on its own.</p>
+        <span class="num">03</span>
+        <h3>Leave it alone</h3>
+        <p>Flights are checked in the background. The timeline stays right without you
+        going back to look.</p>
       </div>
       <div class="step">
-        <span class="num">Step four</span>
-        <h3>Share it</h3>
-        <p>Send a link to whoever needs it, showing only the sections you pick.</p>
+        <span class="num">04</span>
+        <h3>Send it round</h3>
+        <p>A link for whoever&rsquo;s coming, showing only the bits you want them to see.</p>
       </div>
     </div>
   </div>
@@ -275,21 +196,26 @@
 
 <section id="pricing">
   <div class="wrap">
-    <h2>Pricing</h2>
-    <p class="sub">TripManager is a paid product. Plans and prices are not final yet.</p>
+    <span class="eyebrow">Pricing</span>
+    <h2>Nextleg is a paid app.</h2>
+    <p class="sub">Plans and prices aren&rsquo;t settled yet, so there&rsquo;s nothing to sign up to today.</p>
 
     <div class="note">
       <strong>Not open for sign-ups yet.</strong>
-      TripManager is in active development. Pricing will be published here before
-      it opens, along with a way to sign up.
+      Nextleg is still being built. When it opens, the plans and what they cost will be
+      here, along with a way in.
     </div>
   </div>
 </section>
 
 <footer class="site">
   <div class="wrap">
-    <span>TripManager</span>
-    <span>All rights reserved.</span>
+    <img src="assets/brand/nextleg-lockup-horizontal-on-dark.svg" alt="Nextleg">
+    <span>&copy; 2026 Nextleg. All rights reserved.</span>
+    <nav>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
   </div>
 </footer>
 
